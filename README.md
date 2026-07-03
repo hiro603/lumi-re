@@ -1,6 +1,6 @@
-# lumière — handmade accessory
+# LIGNE — handmade accessory
 
-ハンドメイドアクセサリーブランド「lumière」のコーポレートサイト。
+ハンドメイドアクセサリーブランド「LIGNE」のコーポレートサイト。
 
 ## 使用技術
 

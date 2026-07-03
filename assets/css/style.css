@@ -736,6 +736,16 @@ component > form
 }
 
 /*!
+component > notice
+------------------------------
+*/
+.c-notice {
+  font-size: 0.75rem;
+  color: var(--color-stone-600);
+  text-align: center;
+}
+
+/*!
 layout > container
 ------------------------------
 */
